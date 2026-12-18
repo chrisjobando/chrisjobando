@@ -7,7 +7,7 @@
 <br />
 <br />
 
-Hi, I'm Christopher Obando, a Frontend Developer 🚀 from Atlanta! Currently, I'm a frontend developer at Microsoft working on [Microsoft Lists](https://www.microsoft.com/en-us/microsoft-365/microsoft-lists). I'm passionate about social good, universal design, and Italian horror films from the 70s.
+Hi, I'm Christopher Obando, a Software Engineer 🚀 from Atlanta! Currently, I'm at Microsoft working on [Microsoft Copilot for SharePoint](https://adoption.microsoft.com/en-us/copilot-in-sharepoint/). I'm passionate about social good, universal design, and Italian horror films from the 70s.
 
   <img align="right" alt="Chris's Logo" src="https://cdn.dribbble.com/users/2972275/screenshots/5746777/logo2.png" />
 
@@ -16,7 +16,6 @@ Hi, I'm Christopher Obando, a Frontend Developer 🚀 from Atlanta! Currently, I
 - 🌱 I love to design for diverse communities; 
 - 👯 I’m looking to collaborate on personal projects;
 - 💬 Ask me about universal design;
-- 📫 How to reach me: chrisjobando@gmail.com;
 
 **Languages and Tools:**  
 
